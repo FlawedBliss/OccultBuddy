@@ -51,9 +51,10 @@ public class ConfigWindow : Window, IDisposable
         ImGui.TextUnformatted("(?)");
         if (ImGui.IsItemHovered())
         {
-            ImGui.BeginTooltip();
+            ImGui.BeginTooltip()
             ImGui.TextUnformatted("Enabling crowd sourcing will send information about treasure coffers you find back to the developer.");
             ImGui.TextUnformatted("Only data related to ingame objects is sent, no information that is linked to your game or character in any way.");
+            ImGui.EndToolTip();
         }
         
         if(ImGui.Button("Add Markers for all Treasures"))
